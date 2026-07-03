@@ -1,0 +1,42 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    image: trading-dashboard-backend:latest
+    networks:
+      - easypanel
+    ports:
+      - target: 8000
+    deploy:
+      replicas: 1
+      restart_policy:
+        condition: any
+        delay: 5s
+      labels:
+        - "traefik.enable=false"
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    image: trading-dashboard-frontend:latest
+    networks:
+      - easypanel
+    ports:
+      - target: 3000
+    deploy:
+      replicas: 1
+      restart_policy:
+        condition: any
+        delay: 5s
+      labels:
+        - "traefik.enable=true"
+        - "traefik.http.routers.trading.rule=Host(`trading.ywzal8.easypanel.host`)"
+        - "traefik.http.routers.trading.entrypoints=websecure"
+        - "traefik.http.routers.trading.tls.certresolver=letsencrypt"
+        - "traefik.http.services.trading.loadbalancer.server.port=3000"
+
+networks:
+  easypanel:
+    external: true

@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+.venv/
+env/
+
+# Node
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env
+frontend/.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Docker
+.docker/
+
+# OS
+*.log
+
+# Config - secrets
+config/.env
+scripts/.env
+.env
+
+# Data files - no commitear datos financieros ni CSVs de posiciones
+data/journal/*.json
+data/tastytrade/*.csv
+backend/processed/*.csv
+backend/data/*.csv
+*.csv

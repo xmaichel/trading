@@ -1,0 +1,198 @@
+{
+  "GDX": {
+    "symbol": "GDX",
+    "price": 77.0,
+    "prev_close": 82.51,
+    "change": -5.51,
+    "change_pct": -6.68
+  },
+  "SPY": {
+    "symbol": "SPY",
+    "price": 728.99,
+    "prev_close": 746.74,
+    "change": -17.75,
+    "change_pct": -2.38
+  },
+  "SLV": {
+    "symbol": "SLV",
+    "price": 53.28,
+    "prev_close": 59.51,
+    "change": -6.23,
+    "change_pct": -10.47
+  },
+  "VOO": {
+    "symbol": "VOO",
+    "price": 670.26,
+    "prev_close": 688.11,
+    "change": -17.85,
+    "change_pct": -2.59
+  },
+  "SMH": {
+    "symbol": "SMH",
+    "price": 611.61,
+    "prev_close": 659.88,
+    "change": -48.27,
+    "change_pct": -7.31
+  },
+  "FCX": {
+    "symbol": "FCX",
+    "price": 62.45,
+    "prev_close": 68.68,
+    "change": -6.23,
+    "change_pct": -9.07
+  },
+  "QQQ": {
+    "symbol": "QQQ",
+    "price": 706.52,
+    "prev_close": 740.62,
+    "change": -34.1,
+    "change_pct": -4.6
+  },
+  "EWY": {
+    "symbol": "EWY",
+    "price": 197.28,
+    "prev_close": 219.2,
+    "change": -21.92,
+    "change_pct": -10.0
+  },
+  "IBIT": {
+    "symbol": "IBIT",
+    "price": 33.85,
+    "prev_close": 35.62,
+    "change": -1.77,
+    "change_pct": -4.97
+  },
+  "XLE": {
+    "symbol": "XLE",
+    "price": 53.84,
+    "prev_close": 53.77,
+    "change": 0.07,
+    "change_pct": 0.13
+  },
+  "AVGO": {
+    "symbol": "AVGO",
+    "price": 365.02,
+    "prev_close": 411.35,
+    "change": -46.33,
+    "change_pct": -11.26
+  },
+  "NVDA": {
+    "symbol": "NVDA",
+    "price": 192.53,
+    "prev_close": 210.69,
+    "change": -18.16,
+    "change_pct": -8.62
+  },
+  "MSFT": {
+    "symbol": "MSFT",
+    "price": 372.97,
+    "prev_close": 379.4,
+    "change": -6.43,
+    "change_pct": -1.69
+  },
+  "GOOGL": {
+    "symbol": "GOOGL",
+    "price": 337.39,
+    "prev_close": 368.03,
+    "change": -30.64,
+    "change_pct": -8.33
+  },
+  "AAPL": {
+    "symbol": "AAPL",
+    "price": 283.78,
+    "prev_close": 298.01,
+    "change": -14.23,
+    "change_pct": -4.78
+  },
+  "AMZN": {
+    "symbol": "AMZN",
+    "price": 232.69,
+    "prev_close": 244.39,
+    "change": -11.7,
+    "change_pct": -4.79
+  },
+  "META": {
+    "symbol": "META",
+    "price": 550.25,
+    "prev_close": 577.22,
+    "change": -26.97,
+    "change_pct": -4.67
+  },
+  "XOM": {
+    "symbol": "XOM",
+    "price": 136.54,
+    "prev_close": 137.81,
+    "change": -1.27,
+    "change_pct": -0.92
+  },
+  "CVX": {
+    "symbol": "CVX",
+    "price": 171.06,
+    "prev_close": 173.63,
+    "change": -2.57,
+    "change_pct": -1.48
+  },
+  "JPM": {
+    "symbol": "JPM",
+    "price": 329.05,
+    "prev_close": 325.22,
+    "change": 3.83,
+    "change_pct": 1.18
+  },
+  "BAC": {
+    "symbol": "BAC",
+    "price": 57.88,
+    "prev_close": 56.2,
+    "change": 1.68,
+    "change_pct": 2.99
+  },
+  "XLF": {
+    "symbol": "XLF",
+    "price": 53.57,
+    "prev_close": 53.57,
+    "change": 0.0,
+    "change_pct": 0.0
+  },
+  "XLU": {
+    "symbol": "XLU",
+    "price": 46.2,
+    "prev_close": 44.76,
+    "change": 1.44,
+    "change_pct": 3.22
+  },
+  "XLI": {
+    "symbol": "XLI",
+    "price": 181.2,
+    "prev_close": 180.91,
+    "change": 0.29,
+    "change_pct": 0.16
+  },
+  "XLY": {
+    "symbol": "XLY",
+    "price": 114.37,
+    "prev_close": 117.16,
+    "change": -2.79,
+    "change_pct": -2.38
+  },
+  "XLP": {
+    "symbol": "XLP",
+    "price": 84.71,
+    "prev_close": 83.3,
+    "change": 1.41,
+    "change_pct": 1.69
+  },
+  "IWM": {
+    "symbol": "IWM",
+    "price": 299.83,
+    "prev_close": 295.59,
+    "change": 4.24,
+    "change_pct": 1.43
+  },
+  "DIA": {
+    "symbol": "DIA",
+    "price": 517.75,
+    "prev_close": 515.52,
+    "change": 2.23,
+    "change_pct": 0.43
+  }
+}
