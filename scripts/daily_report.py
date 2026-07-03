@@ -4,7 +4,7 @@ daily_report.py — Reporte diario completo de trading
 Fusión de daily_levels.py + daily_setup.py
 Corre como no_agent cron, entrega texto directo.
 
-Output: stdout (para cron) + data/prices.json (para dashboard)"""
+Output: stdout (para cron) + data/prices.json (para dashboard)
 """
 
 import json
